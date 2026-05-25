@@ -1,0 +1,90 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      :root {
+        --bg: #0a0a0a;
+        --fg: #f5f5f5;
+        --muted: #888;
+        --accent: #4ade80;
+        --border: #1f1f1f;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 1200px;
+        height: 630px;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .card {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        padding: 80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .headline {
+        font-size: 76px;
+        line-height: 1.05;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        max-width: 900px;
+      }
+      .subtitle {
+        margin-top: 24px;
+        font-size: 24px;
+        color: var(--muted);
+        font-weight: 500;
+      }
+      .snippet {
+        position: absolute;
+        left: 80px;
+        bottom: 80px;
+        max-width: 700px;
+        padding: 18px 22px;
+        background: #111;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+        font-size: 16px;
+        color: #d4d4d4;
+        line-height: 1.5;
+        white-space: pre-wrap;
+      }
+      .watermark {
+        position: absolute;
+        right: 80px;
+        bottom: 80px;
+        font-size: 18px;
+        color: var(--muted);
+        letter-spacing: 0.02em;
+      }
+      .dot {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--accent);
+        margin-right: 10px;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="headline">{{headline}}</div>
+      <div class="subtitle"><span class="dot"></span>{{subtitle}}</div>
+      {{#snippet}}
+      <pre class="snippet">{{snippet}}</pre>
+      {{/snippet}}
+      <div class="watermark">ship-post</div>
+    </div>
+  </body>
+</html>

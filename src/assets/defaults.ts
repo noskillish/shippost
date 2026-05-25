@@ -91,35 +91,34 @@ export const DEFAULT_TEMPLATE_HTML = `<!doctype html>
         position: relative;
         width: 1200px;
         height: 630px;
-        padding: 80px;
+        padding: 72px 80px;
         display: flex;
         flex-direction: column;
-        justify-content: center;
+        justify-content: flex-start;
       }
       .headline {
-        font-size: 76px;
-        line-height: 1.05;
+        font-size: 64px;
+        line-height: 1.08;
         font-weight: 700;
         letter-spacing: -0.02em;
-        max-width: 900px;
+        max-width: 1000px;
+        margin-top: 40px;
       }
       .subtitle {
-        margin-top: 24px;
+        margin-top: 28px;
         font-size: 24px;
         color: var(--muted);
         font-weight: 500;
       }
       .snippet {
-        position: absolute;
-        left: 80px;
-        bottom: 80px;
-        max-width: 700px;
-        padding: 18px 22px;
+        margin: 40px 0 0 0;
+        max-width: 760px;
+        padding: 20px 24px;
         background: #111;
         border: 1px solid var(--border);
-        border-radius: 8px;
+        border-radius: 10px;
         font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
-        font-size: 16px;
+        font-size: 17px;
         color: #d4d4d4;
         line-height: 1.5;
         white-space: pre-wrap;
